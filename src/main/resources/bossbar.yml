@@ -1,0 +1,58 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║              DG_Chat BossBar Configuration                ║
+# ║              Author: DANGERxDEV                           ║
+# ║         Website: https://www.tournamentmc.fun             ║
+# ╚═══════════════════════════════════════════════════════════╝
+
+# Master switch
+enabled: true
+
+# How often to refresh bar titles and re-check conditions (ticks, 20 = 1 second)
+refresh-interval: 20
+
+# Toggle messages (supports MiniMessage)
+toggle-on-message: "<gradient:#58FF00:#29FF06>✔ BossBar enabled!</gradient>"
+toggle-off-message: "<gradient:#ED213A:#93291E>✖ BossBar disabled!</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# BOSS BARS
+# Use <f> as a separator for animated titles (instead of |)
+# ═══════════════════════════════════════════════════════════
+
+bars:
+
+  # ── Default welcome bar ──────────────────
+  welcome:
+    enabled: false
+    display-condition: ""
+    title: "<gradient:#F7971E:#FFD200><bold>🗡 TOURNAMENT MC 🗡</bold></gradient><f><gradient:#FFD700:#FF8C00><bold>⚔ Competitive Events ⚔</bold></gradient><f>%animation:Website%"
+    progress: "100"
+    color: YELLOW
+    style: PROGRESS
+
+  # ── Health bar ────
+  health:
+    enabled: false
+    display-condition: ""
+    title: "<gradient:#ED213A:#93291E>❤ Health: %health% / %max_health%</gradient>"
+    progress: "%health%"
+    color: RED
+    style: NOTCHED_10
+
+  # ── VIP-only bar ──────────────────────────────────────────
+  vip-bar:
+    enabled: true
+    display-condition: "permission:dgchat.mention.vip"
+    title: "<gradient:#FFD700:#FFA500><bold>⭐ Legend's ⭐</bold></gradient><f><gold>Thanks for supporting us!</gold>"
+    progress: "100"
+    color: YELLOW
+    style: NOTCHED_6
+
+  # ── Arena world bar ───────────────────────────────────────
+  arena-bar:
+    enabled: false
+    display-condition: "%world%=arena"
+    title: "<gradient:#FF416C:#FF4B2B><bold>⚔ PvP ARENA — Good Luck! ⚔</bold></gradient>"
+    progress: "100"
+    color: RED
+    style: NOTCHED_20

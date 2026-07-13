@@ -1,0 +1,86 @@
+# ╔═══════════════════════════════════════════════════════════════╗
+# ║           DG_Chat TabList Configuration (TAB-style)           ║
+# ║           Author: DANGERxDEV                                  ║
+# ║           Website: https://www.tournamentmc.fun               ║
+# ╚═══════════════════════════════════════════════════════════════╝
+
+enabled: true
+
+# ═══════════════════════════════════════════════════════════
+# HEADER & FOOTER
+# ═══════════════════════════════════════════════════════════
+
+header-footer:
+  enabled: true
+  update-interval: 40
+  designs:
+    default:
+      header:
+        - "%animation:BouncingLight%"
+        - ""
+        - "%animation:ServerName%"
+        - "<gray>Competitive Event Network</gray>"
+        - ""
+        - "<dark_gray>•</dark_gray> <gray>Online Players:</gray> <yellow>%online%</yellow> <dark_gray>|</dark_gray> <gray>TPS:</gray> <green>%tps%</green>"
+        - ""
+
+      footer:
+        - ""
+        - "<dark_gray>•</dark_gray> <gray>Latency:</gray> <yellow>%ping%ms</yellow>"
+        - ""
+        - "%animation:Website%"
+        - "<dark_gray>•</dark_gray> <gray>Powered by</gray> <gradient:#FF416C:#FF4B2B>ServerVerse</gradient>"
+        - ""
+        - "%animation:BouncingLightReverse%"
+        - ""
+
+# ═══════════════════════════════════════════════════════════
+# TABLIST NAME FORMATTING
+# ═══════════════════════════════════════════════════════════
+
+tablist-name-formatting:
+  enabled: true
+  format:
+    prefix: "%luckperms_prefix%"
+    name: "%player_name%  "
+    suffix: "&7[&#86F517%ping%ms&7]"
+
+# ═══════════════════════════════════════════════════════════
+# NAMETAG FORMATTING (Above Head)
+# ═══════════════════════════════════════════════════════════
+
+nametag-formatting:
+  enabled: true
+  format:
+    prefix: "%luckperms_prefix%"
+    name: "%player_name%"
+    suffix: " &7(&#86F517%ping%ms&7)"
+  force-name-color:
+    enabled: true
+    color: "&c"
+    exclude-groups:
+      - "builder"
+      - "host"
+      - "staff"
+      - "default"
+
+# ═══════════════════════════════════════════════════════════
+# SCOREBOARD TEAMS & NAMETAG SORTING
+# ═══════════════════════════════════════════════════════════
+
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  sorting-types:
+    - "GROUPS:host,dev,staff,builder,default"
+    - "PLACEHOLDER_A_TO_Z:%player_name%"
+
+# ═══════════════════════════════════════════════════════════
+# PLAYERLIST OBJECTIVE
+# ═══════════════════════════════════════════════════════════
+
+playerlist-objective:
+  enabled: false
+  value: "%ping%"
+  render-type: INTEGER

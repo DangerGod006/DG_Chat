@@ -1,0 +1,101 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║              DG_Chat Hover UI Configuration               ║
+# ║              Author: DANGERxDEV                           ║
+# ║         Website: https://www.tournamentmc.fun             ║
+# ╚═══════════════════════════════════════════════════════════╝
+
+# Master switch — disables hover entirely when false
+# (player names still appear in chat, just without hover/click)
+enabled: false
+
+# ═══════════════════════════════════════════════════════════
+# CLICK ACTION
+# ═══════════════════════════════════════════════════════════
+# Options: SUGGEST, RUN, OPEN_URL, COPY
+click-action: SUGGEST
+suggest-command: "/msg %player% "
+url: "https://store.tournamentmc.fun"
+
+# ═══════════════════════════════════════════════════════════
+# DISPLAY NAME FORMAT
+# ═══════════════════════════════════════════════════════════
+# The clickable name shown in chat
+# Placeholders: %player_name%, %prefix%, %suffix%, %tag%
+display-name: "%prefix%%player_name%%suffix%"
+show-tag: true
+
+# ═══════════════════════════════════════════════════════════
+# CACHE
+# ═══════════════════════════════════════════════════════════
+# How long (ms) to cache hover per player
+cache-duration: 5000
+
+# ═══════════════════════════════════════════════════════════
+# NORMAL HOVER LINES
+# ═══════════════════════════════════════════════════════════
+# Used when tournament-mode.enabled is false
+#
+# Per-line toggle: prefix a line with "disabled:" to hide it
+# e.g.  - "disabled:<gradient:...>Balance: %balance%</gradient>"
+#
+# Available placeholders:
+#   %player_name%          — player username
+#   %prefix%               — LuckPerms prefix
+#   %suffix%               — LuckPerms suffix
+#   %rank% / %group%       — LuckPerms primary group
+#   %tag%                  — DeluxeTags / SupremeTags tag
+#   %balance%              — raw balance (e.g. 12345.00)
+#   %balance_formatted%    — short balance (e.g. 12.3K)
+#   %playtime%             — hours played (number)
+#   %playtime_formatted%   — formatted (e.g. 2d 3h 10m)
+#   %kills%                — player kills
+#   %deaths%               — deaths
+#   %mob_kills%            — mob kills
+#   %kd_ratio%             — K/D ratio
+#   %world_formatted%      — pretty world name
+#   %health%               — current health
+#   %max_health%           — max health
+#   %food%                 — food level
+#   %level%                — XP level
+#   %ping%                 — ping in ms
+#   %gamemode%             — gamemode name
+#   %tournament_status%    — shows tournament mode status tag
+lines:
+  - "<gradient:#667EEA:#764BA2><bold>%player_name%</bold></gradient>"
+  - "<gray>───────────────</gray>"
+  - "<gradient:#F7971E:#FFD200>🏷</gradient> <white>Rank:</white> %prefix%"
+  - "<gradient:#11998E:#38EF7D>💰</gradient> <white>Money:</white> <green>$%balance_formatted%</green>"
+  - "<gradient:#00C9FF:#92FE9D>🕒</gradient> <white>Playtime:</white> <yellow>%playtime_formatted%</yellow>"
+  - "<gradient:#ED213A:#93291E>⚔</gradient> <white>Kills:</white> <red>%kills%</red>"
+  - "<gradient:#8E2DE2:#4A00E0>☠</gradient> <white>Deaths:</white> <dark_red>%deaths%</dark_red>"
+  - "<gradient:#FC466B:#3F5EFB>📊</gradient> <white>K/D:</white> <gold>%kd_ratio%</gold>"
+  - "<gradient:#43E97B:#38F9D7>🌍</gradient> <white>World:</white> <aqua>%world_formatted%</aqua>"
+  - "<gradient:#FA709A:#FEE140>📶</gradient> <white>Ping:</white> <yellow>%ping%ms</yellow>"
+  - "<gray>───────────────</gray>"
+  - "<gradient:#11998E:#38EF7D>Click to message!</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# TOURNAMENT MODE
+# ═══════════════════════════════════════════════════════════
+# When enabled: true, tournament lines replace normal lines.
+# Toggle with: /dg tournament on|off
+#
+# Great for events — shows combat-focused stats only.
+# Same placeholders as normal lines apply here too.
+tournament-mode:
+  enabled: true
+
+  # Label shown for %tournament_status% in normal lines
+  active-tag: "<gradient:#FFD700:#FF8C00><bold>🏆 TOURNAMENT</bold></gradient>"
+  inactive-tag: "<gray>No active tournament</gray>"
+
+  lines:
+    - "<gradient:#FFD700:#FF8C00><bold>🗡 %player_name% 🗡</bold></gradient>"
+    - "<gradient:#FFD700:#FF4500>━━━━━━━━━━━━━━━━━━━━━━━━━</gradient>"
+    - "<gradient:#FF416C:#FF4B2B>🏆</gradient> <white>ᴛᴏᴜʀɴᴀᴍᴇɴᴛ ᴘʟᴀʏᴇʀ</white>"
+    - "<gradient:#FFD700:#FF8C00>━━━━━━━━━━━━━━━━━━━━━━━━━</gradient>"
+    - "<gradient:#ED213A:#93291E>🗡</gradient> <white>ᴋɪʟʟꜱ:</white> <red><bold>%kills%</bold></red>"
+    - "<gradient:#8E2DE2:#4A00E0>☠</gradient> <white>ᴅᴇᴀᴛʜꜱ:</white> <dark_red><bold>%deaths%</bold></dark_red>"
+    - "<gradient:#FA709A:#FEE140>📶</gradient> <white>ᴘɪɴɢ:</white> <yellow>%ping%ᴍꜱ</yellow>"
+    - "<gradient:#FFD700:#FF8C00>━━━━━━━━━━━━━━━━━━━━━━━━━</gradient>"
+    - "<gradient:#FFD700:#FF4500>⚡ ᴄʟɪᴄᴋ ᴛᴏ ᴍᴇꜱꜱᴀɢᴇ!</gradient>"

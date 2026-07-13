@@ -1,0 +1,201 @@
+name: DG_Chat
+version: 3.0.0
+main: com.dangergod.dgchat.DGChat
+api-version: 1.21
+author: DANGERxDEV
+description: Ultimate Chat Management System with PvP Control
+website: https://www.tournamentmc.fun
+
+# Dependencies
+depend: [LuckPerms, PlaceholderAPI]
+softdepend: [Vault, DeluxeTags, SupremeTags, DG_LavaRise, DG_GLOW]
+
+# Commands
+commands:
+  msg:
+    description: Send a private message to a player
+    usage: /msg <player> <message>
+    aliases: [message, pm, tell, whisper, w, m]
+
+  r:
+    description: Reply to the last player who messaged you
+    usage: /r <message>
+    aliases: [reply]
+
+  announce:
+    description: Send a global announcement with title and chat message
+    usage: /announce <message>
+    permission: dgchat.announce
+    permission-message: "§c⚠ You don't have permission to use this command!"
+
+  msgtoggle:
+    description: Toggle private messages on/off for yourself
+    usage: /msgtoggle
+    aliases: [togglemsg, msgoff, msgon]
+
+  mute:
+    description: Mute a player from chat
+    usage: /mute <player>
+    permission: dgchat.mute
+    permission-message: "§c⚠ You don't have permission to mute players!"
+
+  unmute:
+    description: Unmute a player from chat
+    usage: /unmute <player>
+    permission: dgchat.mute
+    permission-message: "§c⚠ You don't have permission to unmute players!"
+
+  chat:
+    description: Toggle global chat on/off
+    usage: /chat <on|off>
+    permission: dgchat.chat
+    permission-message: "§c⚠ You don't have permission to control global chat!"
+
+  warn:
+    description: Warn a player (3 warnings = 2 day ban)
+    usage: /warn <player> [reason]
+    permission: dgchat.warn
+    permission-message: "§c⚠ You don't have permission to warn players!"
+
+  unwarn:
+    description: Remove a warning from a player
+    usage: /unwarn <player>
+    permission: dgchat.warn
+    permission-message: "§c⚠ You don't have permission to unwarn players!"
+
+  dg:
+    description: DG_Chat administration commands
+    usage: /dg <subcommand>
+    permission: dgchat.admin
+    permission-message: "§c⚠ You don't have permission to use admin commands!"
+
+  glowstart:
+    description: Start the Glow Event (2 chosen players glow red)
+    usage: /glowstart [seconds]
+    permission: dgchat.glow.admin
+    permission-message: "§c⚠ You don't have permission!"
+
+  glowstop:
+    description: Stop the currently running Glow Event
+    usage: /glowstop
+    permission: dgchat.glow.admin
+    permission-message: "§c⚠ You don't have permission!"
+
+# Permissions
+permissions:
+  dgchat.*:
+    description: Grants all DG_Chat permissions
+    default: op
+    children:
+      dgchat.announce: true
+      dgchat.mention.operator: true
+      dgchat.mention.everyone: true
+      dgchat.mention.here: true
+      dgchat.mention.vip: true
+      dgchat.mention.bypass: true
+      dgchat.mute: true
+      dgchat.chat: true
+      dgchat.bypass.spam: true
+      dgchat.bypass.ads: true
+      dgchat.bypass.filter: true
+      dgchat.bypass.slowmode: true
+      dgchat.bypass.globalchat: true
+      dgchat.bypass.mute: true
+      dgchat.whitelist: true
+      dgchat.reload: true
+      dgchat.warn: true
+      dgchat.bypass.warn: true
+      dgchat.admin: true
+      # dgchat.bypass.clearchat EXCLUDED - Must be manually given even to OPs
+
+  dgchat.warn:
+    description: Allows warning players via /warn and /dg warn
+    default: op
+
+  dgchat.bypass.warn:
+    description: Cannot be warned by staff
+    default: false
+
+  dgchat.announce:
+    description: Allows using the /announce command with title and sound effects
+    default: op
+
+  dgchat.mention.operator:
+    description: Enables operator-style red gradient mention colors
+    default: op
+
+  dgchat.mention.everyone:
+    description: Allows using @everyone mention to notify all online players
+    default: op
+
+  dgchat.mention.here:
+    description: Allows using @here mention to notify active players
+    default: op
+
+  dgchat.mention.vip:
+    description: Enables VIP-style gold gradient mention colors
+    default: false
+
+  dgchat.mention.bypass:
+    description: Bypass mention cooldowns
+    default: op
+
+  dgchat.mute:
+    description: Allows muting and unmuting players
+    default: op
+
+  dgchat.chat:
+    description: Allows controlling global chat on/off
+    default: op
+
+  dgchat.bypass.spam:
+    description: Bypass anti-spam restrictions
+    default: op
+
+  dgchat.bypass.ads:
+    description: Bypass advertisement filter
+    default: op
+
+  dgchat.bypass.filter:
+    description: Bypass profanity filter
+    default: op
+
+  dgchat.bypass.slowmode:
+    description: Bypass slow mode
+    default: op
+
+  dgchat.bypass.globalchat:
+    description: Chat when global chat is disabled
+    default: op
+
+  dgchat.bypass.clearchat:
+    description: See chat after clear (Must be explicitly granted)
+    default: false
+
+  dgchat.bypass.mute:
+    description: Cannot be muted by other players
+    default: op
+
+  dgchat.staff.notify:
+    description: Required to receive violation alerts
+    default: false
+
+  dgchat.whitelist:
+    description: Manage server whitelist via /dg whitelist
+    default: op
+
+  dgchat.reload:
+    description: Allows reloading the plugin configuration
+    default: op
+
+  dgchat.admin:
+    description: Access to all admin features and commands
+    default: op
+
+  dgchat.admin.restart:
+    description: Allows scheduling and cancelling server restarts
+    default: op
+
+  dgchat.glow.admin:
+    description: Start/stop the Glow Event
+    default: op

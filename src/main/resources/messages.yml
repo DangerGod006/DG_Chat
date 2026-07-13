@@ -1,0 +1,143 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║                 DG_Chat Messages File v2.0.0             ║
+# ║            All plugin messages and formats               ║
+# ║              Enhanced with MiniMessage                  ║
+# ╚═══════════════════════════════════════════════════════════╝
+
+# ═══════════════════════════════════════════════════════════
+# ERROR MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+no-permission: "<color:#FF4444>⚠ ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ!</color>"
+player-only: "<color:#FF4444>ᴏɴʟʏ ᴘʟᴀʏᴇʀꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ!</color>"
+player-not-found: "<color:#FF4444>ᴘʟᴀʏᴇʀ ɴᴏᴛ ꜰᴏᴜɴᴅ ᴏʀ ᴏꜰꜰʟɪɴᴇ!</color>"
+cannot-message-self: "<color:#FF4444>ʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴍᴇꜱꜱᴀɢᴇ ʏᴏᴜʀꜱᴇʟꜰ!</color>"
+no-reply-target: "<color:#FF4444>ʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴏɴᴇ ᴛᴏ ʀᴇᴘʟʏ ᴛᴏ!</color>"
+player-offline: "<color:#FF4444>ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ɪꜱ ɴᴏ ʟᴏɴɢᴇʀ ᴏɴʟɪɴᴇ!</color>"
+
+# ═══════════════════════════════════════════════════════════
+# CHAT MANAGEMENT MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+chat-disabled: "<color:#FF4444>⚠ ɢʟᴏʙᴀʟ ᴄʜᴀᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴅɪꜱᴀʙʟᴇᴅ!</color>"
+muted-message: "<color:#FF4444>🔇 ʏᴏᴜ ᴀʀᴇ ᴍᴜᴛᴇᴅ ᴀɴᴅ ᴄᴀɴɴᴏᴛ ꜱᴇɴᴅ ᴍᴇꜱꜱᴀɢᴇꜱ!</color>"
+spam-wait: "<color:#FF4444>⚠ ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ %time%ꜱ ʙᴇꜰᴏʀᴇ ᴄʜᴀᴛᴛɪɴɢ ᴀɢᴀɪɴ.</color>"
+same-message: "<color:#FF4444>⚠ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ꜱᴇɴᴅ ᴛʜᴇ ꜱᴀᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴀɢᴀɪɴ ꜱᴏ ǫᴜɪᴄᴋʟʏ!</color>"
+advertisement-blocked: "<color:#FF4444>⚠ ᴀᴅᴠᴇʀᴛɪꜱᴇᴍᴇɴᴛ ᴅᴇᴛᴇᴄᴛᴇᴅ! ᴍᴇꜱꜱᴀɢᴇ ʙʟᴏᴄᴋᴇᴅ.</color>"
+
+chat-management:
+  global-chat-messages:
+    cleared: "<gradient:#F7971E:#FFD200><bold>⚠ Chat Cleared</bold></gradient> <gray>— By %player%</gray>"
+
+# ═══════════════════════════════════════════════════════════
+# MUTE SYSTEM MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+mute:
+  cannot-mute-bypass: "<color:#FF4444>⚠ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴍᴜᴛᴇ %player% - ᴛʜᴇʏ ʜᴀᴠᴇ ʙʏᴘᴀꜱꜱ ᴘᴇʀᴍɪꜱꜱɪᴏɴ!</color>"
+  cannot-mute-protected: "<color:#FF4444>⚠ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴍᴜᴛᴇ ᴛʜᴇ ᴘʀᴏᴛᴇᴄᴛᴇᴅ ᴘʟᴀʏᴇʀ!</color>"
+  already-muted: "<gradient:#FFD700:#FFA500>⚠ %player% ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴍᴜᴛᴇᴅ!</gradient>"
+  success-muter: "<color:#FF4444>🔇 ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴍᴜᴛᴇᴅ %player%</color>"
+  success-target: "<color:#FF4444>🔇 ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ᴍᴜᴛᴇᴅ ʙʏ %muter%</color>"
+  not-muted: "<gradient:#FFD700:#FFA500>⚠ %player% ɪꜱ ɴᴏᴛ ᴍᴜᴛᴇᴅ!</gradient>"
+  unmute-success-muter: "<gradient:#58FF00:#29FF06>🔊 ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴜɴᴍᴜᴛᴇᴅ %player%</gradient>"
+  unmute-success-target: "<gradient:#58FF00:#29FF06>🔊 ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ᴜɴᴡᴜᴛᴇᴅ ʙʏ %unmuter%</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# HIDE SYSTEM MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+hide:
+  cannot-hide-self: "<color:#FF4444>⚠ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ʜɪᴅᴇ ʏᴏᴜʀꜱᴇʟꜰ!</color>"
+  cannot-hide-protected: "<color:#FF4444>⚠ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ʜɪᴅᴇ ᴛʜᴇ ᴘʀᴏᴛᴇᴄᴛᴇᴅ ᴘʟᴀʏᴇʀ!</color>"
+  hide-success: "<gradient:#DA70D6:#9B59B6>👁 ʏᴏᴜ ᴀʀᴇ ɴᴏᴡ ʜɪᴅɪɴɢ ᴍᴇꜱꜱᴀɢᴇꜱ ꜰʀᴏᴍ %player%</gradient>"
+  not-hiding: "<gradient:#FFD700:#FFA500>⚠ ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ʜɪᴅɪɴɢ ᴍᴇꜱꜱᴀɢᴇꜱ ꜰʀᴏᴍ %player%!</gradient>"
+  unhide-success: "<gradient:#58FF00:#29FF06>👁 ʏᴏᴜ ᴀʀᴇ ɴᴏ ʟᴏɴɢᴇʀ ʜɪᴅɪɴɢ ᴍᴇꜱꜱᴀɢᴇꜱ ꜰʀᴏᴍ %player%</gradient>"
+  clear-success: "<gradient:#58FF00:#29FF06>👁 ᴄʟᴇᴀʀᴇᴅ ᴀʟʟ ʜɪᴅᴅᴇɴ ᴘʟᴀʏᴇʀꜱ!</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# PRIVATE MESSAGE SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+private-messages:
+  disabled: "<color:#FF4444>⚠ ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢɪɴɢ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴅɪꜱᴀʙʟᴇᴅ!</color>"
+  target-disabled: "<gradient:#FFD700:#FFA500>⚠ %player% ʜᴀꜱ ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ᴅɪꜱᴀʙʟᴇᴅ!</gradient>"
+  toggle-enabled: "<gradient:#58FF00:#29FF06>📨 ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ᴇɴᴀʙʟᴇᴅ!</gradient>"
+  toggle-disabled: "<color:#FF4444>📨 ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ᴅɪꜱᴀʙʟᴇᴅ!</color>"
+  hover-reply: "<gradient:#FFD700:#FFA500>ᴄʟɪᴄᴋ ᴛᴏ ʀᴇᴘʟʏ ᴛᴏ %player%</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# PVP SYSTEM MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+pvp:
+  disabled-attack: "<color:#FF4444>⚠ ᴘᴠᴘ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴅɪꜱᴀʙʟᴇᴅ!</color>"
+  already-enabled: "<gradient:#FFD700:#FFA500>⚠ ᴘᴠᴘ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴇɴᴀʙʟᴇᴅ!</gradient>"
+  already-disabled: "<gradient:#FFD700:#FFA500>⚠ ᴘᴠᴘ ɪꜱ ᴀʟʀᴇᴀᴅʏ ᴅɪꜱᴀʙʟᴇᴅ!</gradient>"
+  system-locked: "<color:#FF4444>⚠ ᴘᴠᴘ ꜱʏꜱᴛᴇᴍ ɪꜱ ᴛᴇᴍᴘᴏʀᴀʀɪʟʏ ʟᴏᴄᴋᴇᴅ! ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ ᴀ ᴍᴏᴍᴇɴᴛ.</color>"
+
+# ═══════════════════════════════════════════════════════════
+# LEGEND PROTECTION MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+legend-protection:
+  line1: "<color:#FF4444>✖ ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ǫᴜᴀʟɪꜰɪᴇᴅ</color>"
+  line2: "<color:#FF4444>ʏᴏᴜ ᴄᴀɴɴᴏᴛ ʙᴀɴ / ᴋɪʟʟ / ᴅᴇᴏᴘ / ᴋɪᴄᴋ</color>"
+  line3: "<gradient:#FFD700:#FFA500>ᴛʜᴇ ʟᴇɢᴇɴᴅ: <yellow>Danger_God_006</yellow></gradient>"
+  line4: "<color:#FF4444>ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴀᴜᴛʜᴏʀɪᴛʏ!</color>"
+
+# ═══════════════════════════════════════════════════════════
+# COMMAND MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+commands:
+  msg-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ᴍꜱɢ <ᴘʟᴀʏᴇʀ> <ᴍᴇꜱꜱᴀɢᴇ></color>"
+  reply-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ʀ <ᴍᴇꜱꜱᴀɢᴇ></color>"
+  announce-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ᴀɴɴᴏᴜɴᴄᴇ <ᴍᴇꜱꜱᴀɢᴇ></color>"
+  announce-success: "<gradient:#58FF00:#29FF06>✔ ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ ꜱᴇɴᴛ ᴛᴏ ᴀʟʟ ᴘʟᴀʏᴇʀꜱ!</gradient>"
+  chat-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ᴄʜᴀᴛ <ᴏɴ|ᴏꜰꜰ></color>"
+  pvp-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ᴘᴠᴘ <ᴏɴ|ᴏꜰꜰ></color>"
+  mute-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ᴍᴜᴛᴇ <ᴘʟᴀʏᴇʀ></color>"
+  unmute-usage: "<color:#FF4444>ᴜꜱᴀɢᴇ: /ᴜɴᴍᴜᴛᴇ <ᴘʟᴀʏᴇʀ></color>"
+  reload-success: "<gradient:#58FF00:#29FF06>✔ ᴅɢ_ᴄʜᴀᴛ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ʀᴇʟᴏᴀᴅᴇᴅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# WARN SYSTEM MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+warn:
+  no-permission: "<color:#FF4444>❌ ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴡᴀʀɴ ᴘʟᴀʏᴇʀꜱ!</color>"
+  not-online: "<color:#FF4444>❌ ᴘʟᴀʏᴇʀ <yellow>%player%</yellow> ɪꜱ ɴᴏᴛ ᴏɴʟɪɴᴇ!</color>"
+  cannot-warn: "<color:#FF4444>❌ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴡᴀʀɴ ᴛʜɪꜱ ᴘʟᴀʏᴇʀ!</color>"
+  no-warnings: "<gradient:#FFD700:#FFA500>⚠ <yellow>%player%</yellow> ʜᴀꜱ ɴᴏ ᴡᴀʀɴɪɴɢꜱ!</gradient>"
+  global-broadcast: "<gradient:#ED213A:#93291E><bold>⚠ WARNING</bold></gradient> <gray>»</gray> <yellow>%player%</yellow> <gray>ʜᴀꜱ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ ʙʏ</gray> <red>%issuer%</red> <gray>(<yellow>%warnings%/%max%</yellow>)</gray> <gray>ʀᴇᴀꜱᴏɴ:</gray> <red>%reason%</red>"
+  target-header: "<gradient:#ED213A:#93291E><bold>╔══════ ⚠ WARNING ⚠ ══════╗</bold></gradient>"
+  target-reason: "  <gray>»</gray> <white>ʀᴇᴀꜱᴏɴ:</white> <yellow>%reason%</yellow>"
+  target-count: "  <gray>»</gray> <white>ᴡᴀʀɴɪɴɢꜱ:</white> <red>%warnings%/%max%</red>"
+  target-remaining: "  <gray>»</gray> <white>ʀᴇᴍᴀɪɴɪɴɢ:</white> <gold>%remaining% ᴡᴀʀɴɪɴɢꜱ ʙᴇꜰᴏʀᴇ ʙᴀɴ</gold>"
+  issuer-confirm: "<gradient:#58FF00:#29FF06>✔ ᴡᴀʀɴᴇᴅ <yellow>%player%</yellow> (<red>%warnings%/%max%</red>)</gradient>"
+  ban-broadcast: "<gradient:#ED213A:#93291E><bold>☠ AUTO-BAN</bold></gradient> <gray>»</gray> <yellow>%player%</yellow> <gray>ʜᴀꜱ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰᴏʀ ʀᴇᴀᴄʜɪɴɢ <red>%max%</red> ᴡᴀʀɴɪɴɢꜱ!</gray>"
+  unwarn-issuer: "<gradient:#58FF00:#29FF06>✔ ʀᴇᴍᴏᴠᴇᴅ ᴀ ᴡᴀʀɴɪɴɢ ꜰʀᴏᴍ <yellow>%player%</yellow> (<red>%warnings%/%max%</red>)</gradient>"
+  unwarn-target: "<gradient:#11998E:#38EF7D>✔ ᴀ ᴡᴀʀɴɪɴɢ ᴡᴀꜱ ʀᴇᴍᴏᴠᴇᴅ ʙʏ <yellow>%issuer%</yellow> (<red>%warnings%/%max%</red>)</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# RESTART SYSTEM MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+restart:
+  initial:
+    title: "<gradient:#FF416C:#FF4B2B><bold>⚠ SERVER RESTARTING</bold></gradient>"
+    subtitle: "<gray>In <yellow><time></yellow> — <white><reason></white></gray>"
+    chat: "<gradient:#FF416C:#FF4B2B><bold>⚠ RESTART SCHEDULED</bold></gradient> <gray>— <yellow><time></yellow> — Reason: <white><reason></white> — By: <yellow><initiator></yellow></gray>"
+    sound: "ENTITY_ENDER_DRAGON_GROWL"
+  countdown:
+    title: "<gradient:#FF416C:#FF4B2B><bold>⚠ <time></bold></gradient>"
+    subtitle: "<gray><reason></gray>"
+    sound: "BLOCK_NOTE_BLOCK_PLING"
+  status:
+    chat: "<gradient:#FF416C:#FF4B2B><bold>⚠</bold></gradient> <gray>Server restarting in <gradient:#F7971E:#FFD200><bold><time></bold></gradient> — <white><reason></white></gray>"
+    actionbar: "<gradient:#FF416C:#FF4B2B>⚠ Restarting in <bold><time></bold></gradient>"
+    sound: "BLOCK_NOTE_BLOCK_PLING"
+  bossbar: "<gradient:#FF416C:#FF4B2B>⚠ Server Restarting in <bold><time></bold></gradient> <gray>— <white><reason></white></gray>"
+  kick-reason: "<gradient:#FF416C:#FF4B2B><bold>SERVER RESTARTING</bold></gradient>\n\n<gray>The server is restarting for:</gray>\n<white><reason></white>\n\n<gray>Please reconnect in a few minutes!</gray>"
+  cancelled: "<gradient:#58FF00:#29FF06><bold>✔</bold></gradient> <gray>Server restart has been <white>cancelled</white> by an administrator.</gray>"

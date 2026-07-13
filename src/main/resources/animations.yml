@@ -1,0 +1,183 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║           DG_Chat Animations Configuration                ║
+# ║           Format identical to TAB plugin                  ║
+# ║           Author: DANGERxDEV                              ║
+# ╚═══════════════════════════════════════════════════════════╝
+
+# ═══════════════════════════════════════════════════════════
+# BOUNCING LIGHT
+# ═══════════════════════════════════════════════════════════
+BouncingLight:
+  change-interval: 80
+  texts:
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white><gold>━</gold>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow><white><bold>━</bold></white>'
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+
+BouncingLightReverse:
+  change-interval: 80
+  texts:
+    - '<yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━</gold><white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<white><bold>━</bold></white><yellow>━━━━━━━━━━━━━━━━━━━━━━━━━━━</yellow>'
+    - '<gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold>'
+
+# ═══════════════════════════════════════════════════════════
+# SERVER NAME
+# ═══════════════════════════════════════════════════════════
+ServerName:
+  change-interval: 300
+  texts:
+    - '<gradient:#F7971E:#FFD200><bold>TOURNAMENT MC</bold></gradient>'
+    - '<gradient:#FF416C:#FF4B2B><bold>TOURNAMENT MC</bold></gradient>'
+    - '<gradient:#43E97B:#38F9D7><bold>TOURNAMENT MC</bold></gradient>'
+    - '<gradient:#667EEA:#764BA2><bold>TOURNAMENT MC</bold></gradient>'
+
+# ═══════════════════════════════════════════════════════════
+# WEBSITE
+# ═══════════════════════════════════════════════════════════
+Website:
+  change-interval: 150
+  texts:
+    - '<gold>www.tournamentmc.fun</gold>'
+    - '<yellow>w</yellow><gold>ww.tournamentmc.fun</gold>'
+    - '<gold>w</gold><yellow>w</yellow><gold>w.tournamentmc.fun</gold>'
+    - '<gold>ww</gold><yellow>w</yellow><gold>.tournamentmc.fun</gold>'
+    - '<gold>www</gold><yellow>.</yellow><gold>tournamentmc.fun</gold>'
+    - '<gold>www.</gold><yellow>t</yellow><gold>ournamentmc.fun</gold>'
+    - '<gold>www.t</gold><yellow>o</yellow><gold>urnamentmc.fun</gold>'
+    - '<gold>www.to</gold><yellow>u</yellow><gold>rnamentmc.fun</gold>'
+    - '<gold>www.tou</gold><yellow>r</yellow><gold>namentmc.fun</gold>'
+    - '<gold>www.tour</gold><yellow>n</yellow><gold>amentmc.fun</gold>'
+    - '<gold>www.tourn</gold><yellow>a</yellow><gold>mentmc.fun</gold>'
+    - '<gold>www.tourna</gold><yellow>m</yellow><gold>entmc.fun</gold>'
+    - '<gold>www.tournam</gold><yellow>e</yellow><gold>ntmc.fun</gold>'
+    - '<gold>www.tourname</gold><yellow>n</yellow><gold>tmc.fun</gold>'
+    - '<gold>www.tournamen</gold><yellow>t</yellow><gold>mc.fun</gold>'
+    - '<gold>www.tournament</gold><yellow>m</yellow><gold>c.fun</gold>'
+    - '<gold>www.tournamentm</gold><yellow>c</yellow><gold>.fun</gold>'
+    - '<gold>www.tournamentmc</gold><yellow>.</yellow><gold>fun</gold>'
+    - '<gold>www.tournamentmc.</gold><yellow>f</yellow><gold>un</gold>'
+    - '<gold>www.tournamentmc.f</gold><yellow>u</yellow><gold>n</gold>'
+    - '<gold>www.tournamentmc.fu</gold><yellow>n</yellow>'
+    - '<gold>www.tournamentmc.fun</gold>'
+
+# ═══════════════════════════════════════════════════════════
+# WELCOME - Typewriter effect
+# ═══════════════════════════════════════════════════════════
+Welcome:
+  change-interval: 400
+  texts:
+    - '<gray><bold>W</bold></gray>'
+    - '<gray><bold>We</bold></gray>'
+    - '<gray><bold>Wel</bold></gray>'
+    - '<gray><bold>Welc</bold></gray>'
+    - '<gray><bold>Welco</bold></gray>'
+    - '<gray><bold>Welcom</bold></gray>'
+    - '<gray><bold>Welcome</bold></gray>'
+    - '<gray><bold>Welcome</bold></gray>'
+    - '<gray><bold>Welcom</bold></gray>'
+    - '<gray><bold>Welco</bold></gray>'
+    - '<gray><bold>Welc</bold></gray>'
+    - '<gray><bold>Wel</bold></gray>'
+    - '<gray><bold>We</bold></gray>'
+    - '<gray><bold>W</bold></gray>'
+
+# ═══════════════════════════════════════════════════════════
+# RAINBOW - Gradient cycle
+# ═══════════════════════════════════════════════════════════
+Rainbow:
+  change-interval: 200
+  texts:
+    - '<gradient:#FF0000:#FF6B6B>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#FF6B00:#FFB347>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#FFD700:#FFEF80>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#00FF00:#80FF80>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#00FFFF:#80FFFF>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#0080FF:#80C0FF>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#8000FF:#C080FF>● TOURNAMENT MC ●</gradient>'
+    - '<gradient:#FF00FF:#FF80FF>● TOURNAMENT MC ●</gradient>'
+
+# ═══════════════════════════════════════════════════════════
+# ONLINE COUNT
+# ═══════════════════════════════════════════════════════════
+OnlineCount:
+  change-interval: 600
+  texts:
+    - '<gray>Players Online:</gray> <yellow>%online%</yellow>'
+    - '<gray>Players Online:</gray> <gold><bold>%online%</bold></gold>'
+
+# ═══════════════════════════════════════════════════════════
+# TOGGLE - Flash warning
+# ═══════════════════════════════════════════════════════════
+Toggle:
+  change-interval: 500
+  texts:
+    - '<red><bold>⚠</bold></red>'
+    - '<yellow>⚠</yellow>'
+
+# ═══════════════════════════════════════════════════════════
+# BARCOLORS - Cycle for bossbars
+# ═══════════════════════════════════════════════════════════
+BarColors:
+  change-interval: 1000
+  texts:
+    - 'RED'
+    - 'BLUE'
+    - 'GREEN'
+    - 'YELLOW'
+    - 'PURPLE'
+    - 'WHITE'

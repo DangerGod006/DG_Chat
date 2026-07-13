@@ -1,0 +1,100 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║              DG_Chat — Glow Event Messages               ║
+# ║   Placeholders: <winner1> <winner2> <killer> <reward>    ║
+# ║     <survivor> <alive> <time> <remaining> <prefix>       ║
+# ║         Format: MiniMessage (gradients supported)        ║
+# ╚═══════════════════════════════════════════════════════════╝
+
+prefix: "<b><gradient:#FF121D:#FF0000>ɢʟᴏᴡ</gradient></b>"
+
+# Countdown broadcast (sent every second)
+countdown: "<dark_gray>[</dark_gray><prefix><dark_gray>]</dark_gray> <gray>ᴇᴠᴇɴᴛ ꜱᴛᴀʀᴛꜱ ɪɴ <white><remaining>ꜱ</white>!</gray>"
+
+# ── Broadcast: event starting ────────────────────────────────────────────────
+broadcast-start:
+  - ""
+  - "  <b><gradient:#FF121D:#FF0000>★ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ꜱᴛᴀʀᴛɪɴɢ ★</gradient></b>"
+  - "  <gray>ᴛᴡᴏ ᴘʟᴀʏᴇʀꜱ ʜᴀᴠᴇ ʙᴇᴇɴ ᴄʜᴏꜱᴇɴ ᴛᴏ <b><red>ɢʟᴏᴡ ʀᴇᴅ</red></b>!</gray>"
+  - "  <gray>ᴄᴀɴ ᴛʜᴇʏ ꜱᴜʀᴠɪᴠᴇ <white><time></white> ᴛᴏ ᴄʟᴀɪᴍ <gold><reward>₹</gold>?</gray>"
+  - ""
+
+# ── Broadcast: winners announced ─────────────────────────────────────────────
+broadcast-winner:
+  - ""
+  - "  <b><gradient:#FF121D:#FF0000>⚠ ɢʟᴏᴡ ᴇᴠᴇɴᴛ</gradient></b>"
+  - "  <gray><b><red><winner1></red></b> & <b><red><winner2></red></b> ᴀʀᴇ ɴᴏᴡ ɢʟᴏᴡɪɴɢ ʀᴇᴅ!</gray>"
+  - "  <gray>ᴋɪʟʟ ᴛʜᴇᴍ ᴡɪᴛʜɪɴ <white><time></white> ᴛᴏ ɢᴇᴛ <gold><reward>₹</gold> ᴇxᴛʀᴀ!</gray>"
+  - ""
+
+# ── Broadcast: glow players survived ─────────────────────────────────────────
+broadcast-survived:
+  - ""
+  - "  <b><gradient:#00b09b:#96c93d>✔ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ᴇɴᴅᴇᴅ</gradient></b>"
+  - "  <gray><b><green><winner1></green></b> & <b><green><winner2></green></b> ꜱᴜʀᴠɪᴠᴇᴅ ᴛʜᴇ ɢʟᴏᴡ!</gray>"
+  - "  <gray>ᴇᴀᴄʜ ᴘʟᴀʏᴇʀ ᴇᴀʀɴᴇᴅ <gold><reward>₹</gold>! ɢᴇɢ!</gray>"
+  - ""
+
+# ── Broadcast: one glow player killed — <winner1>=dead <survivor>=still alive ─
+broadcast-one-killed:
+  - ""
+  - "  <b><gradient:#F2994A:#F2C94C>⚔ ɢʟᴏᴡ ᴋɪʟʟ</gradient></b>"
+  - "  <gray><b><yellow><killer></yellow></b> ᴇʟɪᴍɪɴᴀᴛᴇᴅ <b><red><winner1></red></b> ᴀɴᴅ ɢᴏᴛ <gold><reward>₹</gold>!</gray>"
+  - "  <gray><b><red><survivor></red></b> ɪꜱ ꜱᴛɪʟʟ ɢʟᴏᴡɪɴɢ — ᴋɪʟʟ ᴛʜᴇᴍ ᴛᴏᴏ!</gray>"
+  - ""
+
+# ── Broadcast: both glow players killed ──────────────────────────────────────
+broadcast-both-killed:
+  - ""
+  - "  <b><gradient:#FF121D:#AA0000>✗ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ᴇɴᴅᴇᴅ</gradient></b>"
+  - "  <gray>ʙᴏᴛʜ ɢʟᴏᴡ ᴘʟᴀʏᴇʀꜱ ʜᴀᴠᴇ ʙᴇᴇɴ ᴇʟɪᴍɪɴᴀᴛᴇᴅ!</gray>"
+  - ""
+
+# ── Broadcast: cancelled ─────────────────────────────────────────────────────
+broadcast-cancelled:
+  - "<dark_gray>[</dark_gray><prefix><dark_gray>]</dark_gray> <gray>ᴛʜᴇ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ᴡᴀꜱ ᴄᴀɴᴄᴇʟʟᴇᴅ ʙʏ ᴀɴ ᴀᴅᴍɪɴ.</gray>"
+
+# ── Broadcast: glow player disconnected ──────────────────────────────────────
+broadcast-player-left:
+  - "<dark_gray>[</dark_gray><prefix><dark_gray>]</dark_gray> <gray><b><red><winner1></red></b> ᴅɪꜱᴄᴏɴɴᴇᴄᴛᴇᴅ! ɢʟᴏᴡ ᴇᴠᴇɴᴛ ᴄᴀɴᴄᴇʟʟᴇᴅ.</gray>"
+
+# ── Chosen player messages ────────────────────────────────────────────────────
+chosen-title: "<b><gradient:#FF121D:#FF0000>⚠ ʏᴏᴜ ᴀʀᴇ ɢʟᴏᴡɪɴɢ ⚠</gradient></b>"
+chosen-subtitle: "<gray>ꜱᴜʀᴠɪᴠᴇ <white><time></white> ꜰᴏʀ <gold><reward>₹</gold></gray>"
+
+chosen-chat:
+  - "<b><gradient:#FF121D:#FF0000>⚠ ɢʟᴏᴡ ᴇᴠᴇɴᴛ</gradient></b>"
+  - "<gray>▸ ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ᴄʜᴏꜱᴇɴ ᴀꜱ ᴀ <b><red>ɢʟᴏᴡɪɴɢ ᴘʟᴀʏᴇʀ</red></b>!</gray>"
+  - "<gray>▸ ꜱᴜʀᴠɪᴠᴇ ꜰᴏʀ <white><time></white> ᴛᴏ ᴇᴀʀɴ <gold><reward>₹</gold></gray>"
+  - "<gray>▸ ʏᴏᴜʀ ᴘᴀʀᴛɴᴇʀ: <red><winner2></red> — ꜱᴛᴀʏ ᴀʟɪᴠᴇ ᴛᴏɢᴇᴛʜᴇʀ!</gray>"
+
+# Actionbar for GLOW players — <remaining> <winner1> <winner2> <alive> all available
+chosen-actionbar: "<b><gradient:#FF121D:#FF0000>⚠ ɢʟᴏᴡɪɴɢ</gradient></b> <dark_gray>│</dark_gray> <white><remaining></white> <dark_gray>│</dark_gray> <gray>ᴘᴀʀᴛɴᴇʀ: <red><alive></red></gray>"
+
+# Actionbar for ALL OTHER players — <alive> = names of still-alive glow players
+hunter-actionbar: "<b><gradient:#F2994A:#F2C94C>⚔ ɢʟᴏᴡ ʜᴜɴᴛ</gradient></b> <dark_gray>│</dark_gray> <red><alive></red> <dark_gray>│</dark_gray> <gray><remaining> ʟᴇꜰᴛ — ᴋɪʟʟ ᴛʜᴇᴍ!</gray>"
+
+# ── Survived messages ─────────────────────────────────────────────────────────
+survived-title: "<b><gradient:#00b09b:#96c93d>✔ ʏᴏᴜ ꜱᴜʀᴠɪᴠᴇᴅ!</gradient></b>"
+survived-subtitle: "<gold>ʏᴏᴜ ᴇᴀʀɴᴇᴅ <reward>₹!</gold>"
+survived-chat: "<b><gradient:#00b09b:#96c93d>✔ ꜱᴜʀᴠɪᴠᴇᴅ!</gradient></b> <gray>ʏᴏᴜ ꜱᴛᴀʏᴇᴅ ᴀʟɪᴠᴇ ᴀɴᴅ ᴇᴀʀɴᴇᴅ <gold><reward>₹</gold>! ɴɪᴄᴇʟʏ ᴅᴏɴᴇ!</gray>"
+
+# ── Death messages (for the glow player) ─────────────────────────────────────
+death-title: "<b><gradient:#FF121D:#AA0000>✗ ʏᴏᴜ ᴅɪᴇᴅ</gradient></b>"
+death-subtitle: "<gray>ᴅɪᴅɴ'ᴛ ᴍᴀᴋᴇ ɪᴛ — ɴᴏ ʀᴇᴡᴀʀᴅ!</gray>"
+
+# ── Killer messages ───────────────────────────────────────────────────────────
+killer-title: "<b><gradient:#F2994A:#F2C94C>✔ ᴋɪʟʟ!</gradient></b>"
+killer-subtitle: "<gray>ʏᴏᴜ ᴋɪʟʟᴇᴅ <red><winner1></red> ᴀɴᴅ ɢᴏᴛ <gold><reward>₹</gold>!</gray>"
+killer-chat: "<b><gradient:#F2994A:#F2C94C>⚔ ɢʟᴏᴡ ʜᴜɴᴛ</gradient></b> <gray>ʏᴏᴜ ᴇʟɪᴍɪɴᴀᴛᴇᴅ <red><winner1></red> ᴀɴᴅ ᴄʟᴀɪᴍᴇᴅ <gold><reward>₹</gold>!</gray>"
+
+# ── Errors ────────────────────────────────────────────────────────────────────
+already-running: "<red>⚠ ᴀ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ɪꜱ ᴀʟʀᴇᴀᴅʏ ʀᴜɴɴɪɴɢ!</red>"
+not-running: "<red>⚠ ɴᴏ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ʀᴜɴɴɪɴɢ.</red>"
+not-enough-players: "<red>⚠ ɴᴏᴛ ᴇɴᴏᴜɢʜ ᴘʟᴀʏᴇʀꜱ ᴛᴏ ꜱᴛᴀʀᴛ! ɴᴇᴇᴅ ᴀᴛ ʟᴇᴀꜱᴛ 2.</red>"
+glow-api-missing: "<red>⚠ DG_GLOW ᴘʟᴜɢɪɴ ɪꜱ ɴᴏᴛ ɪɴꜱᴛᴀʟʟᴇᴅ!</red>"
+stopped: "<green>✔ ɢʟᴏᴡ ᴇᴠᴇɴᴛ ꜱᴛᴏᴘᴘᴇᴅ.</green>"
+
+# ── Event settings ────────────────────────────────────────────────────────────
+glow-time: "10m"
+reward: "50"
+countdown-seconds: 10

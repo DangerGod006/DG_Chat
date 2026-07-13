@@ -1,0 +1,172 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║              DG_Chat Configuration v2.0.0                ║
+# ║              Author: Danger_Got_006                       ║
+# ║         Website: https://store.tournamentmc.fun           ║
+# ║        Ultimate Chat Management System                    ║
+# ╚═══════════════════════════════════════════════════════════╝
+
+# ═══════════════════════════════════════════════════════════
+# CHAT FORMAT SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+chat-format-enabled: true
+chat-delay-seconds: 0
+same-message-cooldown: 0
+global-chat-enabled: true
+
+# ═══════════════════════════════════════════════════════════
+# CHAT FORMAT
+# ═══════════════════════════════════════════════════════════
+
+chat:
+  format: '%player_name% &8➠ &7%message%'
+  enable-mention-system: true
+  # Examples:
+  # format: '&7[&a%player_name%&7] &8» &f%message%'  # Legacy colors
+  # format: '<gray>[<green>%player_name%</green>] » <white>%message%</white>'  # MiniMessage
+  # format: '%player_name% &8➠ &r%message%'  # With reset code
+
+# ═══════════════════════════════════════════════════════════
+# PRIVATE MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+private-messages:
+  enabled: true
+  click-to-reply: true
+  sound-enabled: true
+  allow-toggle: true
+  format:
+    sender: "<gradient:#43E97B:#38F9D7>[me → %receiver%]</gradient> <white>%message%</white>"
+    receiver: "<gradient:#667EEA:#764BA2>[%sender% → me]</gradient> <white>%message%</white>"
+
+# ═══════════════════════════════════════════════════════════
+# MENTION SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+mentions:
+  enabled: true
+  sound-enabled: true
+  title-enabled: true
+  actionbar-enabled: true
+  actionbar-duration: 10
+  tab-completion-enabled: true
+  formats:
+    default: "<u><gradient:#F7971E:#FFD200>@%playername%</gradient></u>&r"
+    operator: "<u><gradient:#FF416C:#FF4B2B>@%playername%</gradient></u>&r"
+
+# ═══════════════════════════════════════════════════════════
+# CHAT MANAGEMENT
+# ═══════════════════════════════════════════════════════════
+
+chat-management:
+  mute-system-enabled: true
+  hide-system-enabled: true
+  global-chat-messages:
+    enabled: "<gradient:#11998E:#38EF7D><bold>✓ Global Chat Enabled</bold></gradient> <gray>— Players can now chat freely!</gray>"
+    disabled: "<gradient:#ED213A:#93291E><bold>✖ Global Chat Disabled</bold></gradient> <gray>— Chat has been temporarily disabled!</gray>"
+
+# ═══════════════════════════════════════════════════════════
+# PVP SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+pvp-system:
+  enabled: true
+  default-state: true
+  messages:
+    enabled:
+      title: "<gradient:#11998E:#38EF7D><bold>⚔ PvP Enabled</bold></gradient>"
+      subtitle: "<gradient:#A8E063:#56AB2F>Players can now fight!</gradient>"
+      chat: "<gradient:#11998E:#38EF7D>⚔ Global PvP has been enabled!</gradient>"
+    disabled:
+      title: "<gradient:#ED213A:#93291E><bold>🛡 PvP Disabled</bold></gradient>"
+      subtitle: "<gradient:#F5AF19:#F12711>Players are now safe!</gradient>"
+      chat: "<gradient:#ED213A:#93291E>🛡 Global PvP has been disabled!</gradient>"
+    reset: "<gradient:#F7971E:#FFD200>⚡ PvP system has been reset to default!</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# ANNOUNCEMENT SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+announce:
+  title: "<gradient:#F7971E:#FFD200><bold>📢 Announcement</bold></gradient>"
+  subtitle: "<gradient:#667EEA:#764BA2>Check the chat for details!</gradient>"
+  chat-format: "<gradient:#FF512F:#F09819>📢</gradient> <white>%message%</white>"
+  title-fade-in: 10
+  title-stay: 60
+  title-fade-out: 20
+  sound-enabled: true
+
+# ═══════════════════════════════════════════════════════════
+# DEATH MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+death-messages:
+  enabled: true
+  use-gradients: true
+
+# ═══════════════════════════════════════════════════════════
+# ADVERTISEMENT FILTER
+# ═══════════════════════════════════════════════════════════
+
+advertisement-filter:
+  enabled: false
+  log-attempts: true
+  # Advanced detection patterns:
+  # - Domain extensions: .net, .com, .org, .gg, .fun, .xyz, etc.
+  # - Server prefixes: play., mc., join., connect., server., hub., lobby.
+  # - IP addresses: xxx.xxx.xxx.xxx (with bypass detection)
+  # - URLs: http://, https://, www.
+  # - Obfuscation: dot, (dot), [dot], {dot}, <dot>, -dot-, _dot_, *dot*, =dot=, +dot+
+  # - Bypass attempts: play,server,net | play server net | play.server.net
+  # - Common server names with TLDs
+  # - Port numbers: :25565, :19132, etc.
+  # Examples blocked:
+  # - play.spymx.xyz ✓
+  # - play,servername,net ✓
+  # - play server net ✓
+  # - mc(dot)server(dot)com ✓
+  # - 192.168.1.1 ✓
+  # - hypixel.net ✓
+  # - server.gg ✓
+
+# ═══════════════════════════════════════════════════════════
+# SOUNDS
+# ═══════════════════════════════════════════════════════════
+
+sounds:
+  chat-toggle: "BLOCK_NOTE_BLOCK_PLING"
+  mention-receive: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  mention-send: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  private-message: "BLOCK_NOTE_BLOCK_CHIME"
+  announcement: "ENTITY_PLAYER_LEVELUP"
+  pvp-toggle: "BLOCK_ANVIL_USE"
+  pvp-enabled: "ENTITY_PLAYER_LEVELUP"
+  pvp-disabled: "BLOCK_ANVIL_LAND"
+  mute-action: "BLOCK_ANVIL_LAND"
+
+# ═══════════════════════════════════════════════════════════
+# HOVER UI SETTINGS
+# ═══════════════════════════════════════════════════════════
+
+hover:
+  enabled: false
+  click-action: SUGGEST
+  lines:
+    - "<gradient:#667EEA:#764BA2><bold>%player_name%</bold></gradient>"
+    - "<gray>───────────────</gray>"
+    - "<gradient:#F7971E:#FFD200>🏷</gradient> <white>Rank:</white> %luckperms_prefix%"
+    - "<gradient:#11998E:#38EF7D>💰</gradient> <white>Money:</white> <green>%balance%</green>"
+    - "<gradient:#F5AF19:#F12711>🕒</gradient> <white>Playtime:</white> <yellow>%playtime%h</yellow>"
+    - "<gradient:#ED213A:#93291E>⚔</gradient> <white>Kills:</white> <red>%kills%</red>"
+    - "<gradient:#8E2DE2:#4A00E0>☠</gradient> <white>Deaths:</white> <dark_red>%deaths%</dark_red>"
+    - "<gray>───────────────</gray>"
+    - "<gradient:#43E97B:#38F9D7>Click to message!</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# JOIN & LEAVE MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+join-leave:
+  enabled: true
+  join-message: "<gradient:#11998E:#38EF7D>➜</gradient> <white>%player_name%</white> <gradient:#A8E063:#56AB2F>joined the server</gradient>"
+  leave-message: "<gradient:#ED213A:#93291E>➜</gradient> <white>%player_name%</white> <gradient:#F5AF19:#F12711>left the server</gradient>"

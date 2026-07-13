@@ -1,0 +1,217 @@
+# ╔═════════════════════════════════════════════════════════╗
+# ║         DG_Chat Configuration v2.0.0                    ║
+# ║               Author: DANGERxDEV                        ║
+# ║      Website: https://www.tournamentmc.fun              ║
+# ║        Ultimate Chat Management System                  ║
+# ╚═════════════════════════════════════════════════════════╝
+
+# ═══════════════════════════════════════════════════════════
+# CHAT FORMAT SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+chat-format-enabled: true
+chat-delay-seconds: 0
+same-message-cooldown: 0
+global-chat-enabled: true
+# Auto-warn player after sending the same/similar message this many times in a row
+spam-repeat-warn-threshold: 4
+
+# ═══════════════════════════════════════════════════════════
+# CHAT FORMAT
+# ═══════════════════════════════════════════════════════════
+
+chat:
+  format: '%player_name% &8➠ &7%message%'
+  enable-mention-system: true
+  # When true, hovering anywhere on the chat line shows the player stats card
+  # (same behaviour as RxHoverStats — name, separator, and message all share the hover)
+  # When false (default), only the player name is hoverable
+  hover-full-line: false
+
+# ═══════════════════════════════════════════════════════════
+# PRIVATE MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+private-messages:
+  enabled: true
+  click-to-reply: true
+  sound-enabled: true
+  allow-toggle: true
+  format:
+    sender: "<gradient:#43E97B:#38F9D7>[me → %receiver%]</gradient> <white>%message%</white>"
+    receiver: "<gradient:#667EEA:#764BA2>[%sender% → me]</gradient> <white>%message%</white>"
+
+# ═══════════════════════════════════════════════════════════
+# MENTION SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+mentions:
+  enabled: true
+  sound-enabled: true
+  title-enabled: true
+  actionbar-enabled: true
+  actionbar-duration: 10
+  tab-completion-enabled: true
+  particles-enabled: true
+  cooldown:
+    enabled: true
+    duration: 30
+    everyone-cooldown: 300
+  formats:
+    default: "<gradient:#F7971E:#FFD200>&n@%playername% &r"
+    operator: "<gradient:#FF416C:#FF4B2B><bold>&n@%playername% &r"
+    everyone: "<gradient:#FF0000:#FF6B6B><bold>&n@EVERYONE &r"
+    here: "<gradient:#00C9FF:#92FE9D><bold>&n@HERE &r"
+
+# ═══════════════════════════════════════════════════════════
+# CHAT MANAGEMENT
+# ═══════════════════════════════════════════════════════════
+
+chat-management:
+  mute-system-enabled: true
+  hide-system-enabled: true
+  global-chat-messages:
+    enabled: "<gradient:#11998E:#38EF7D><bold>✓ Global Chat Enabled</bold></gradient> <gray>— Players can now chat freely!</gray>"
+    disabled: "<gradient:#ED213A:#93291E><bold>✖ Global Chat Disabled</bold></gradient> <gray>— Chat has been disabled!</gray>"
+    cleared: "<gradient:#F7971E:#FFD200><bold>⚠ Chat Cleared</bold></gradient> <gray>— By %player%</gray>"
+
+# ═══════════════════════════════════════════════════════════
+# ANNOUNCEMENT SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+announce:
+  title: "<gradient:#F7971E:#FFD200><bold>📢 Announcement</bold></gradient>"
+  subtitle: "<gradient:#667EEA:#764BA2>Check the chat for details!</gradient>"
+  chat-format: "<gradient:#FF512F:#F09819>📢 <b><gradient:#FF0000:#FF0000>%message%</gradient></b>"
+  title-fade-in: 10
+  title-stay: 60
+  title-fade-out: 20
+  sound-enabled: true
+
+# ═══════════════════════════════════════════════════════════
+# DEATH MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+death-messages:
+  enabled: true
+  use-gradients: true
+
+# ═══════════════════════════════════════════════════════════
+# ADVERTISEMENT FILTER
+# ═══════════════════════════════════════════════════════════
+
+advertisement-filter:
+  enabled: false
+  log-attempts: true
+  # Under Maintenance Making More Better Detection
+  # And Fixing Wrong Detection Wait For New Update (By DANGERxDEV)
+  # Advanced detection patterns:
+  # - Domain extensions: .net, .com, .org, .gg, .fun, .xyz, etc.
+  # - Server prefixes: play., mc., join., connect., server., hub., lobby.
+  # - IP addresses: xxx.xxx.xxx.xxx (with bypass detection)
+  # - URLs: http://, https://, www.
+  # - Obfuscation: dot, (dot), [dot], {dot}, <dot>, -dot-, _dot_, *dot*, =dot=, +dot+
+  # - Bypass attempts: play,server,net | play server net | play.server.net
+  # - Common server names with TLDs
+  # - Port numbers: :25565, :19132, etc.
+  # Examples blocked:
+  # - play.flexmc.fun ✓
+  # - play,servername,net ✓
+  # - play server net ✓
+  # - mc(dot)server(dot)com ✓
+  # - 192.168.1.1 ✓
+  # - hypixel.net ✓
+  # - server.gg ✓
+
+# ═══════════════════════════════════════════════════════════
+# CHAT FILTER (Profanity)
+# ═══════════════════════════════════════════════════════════
+
+chat-filter:
+  enabled: false
+  # true = block entire message, false = replace bad words with *
+  block-message: false
+  # Character used to replace bad words (when block-message is false)
+  replacement-character: "*"
+  # Notify staff when filter is triggered
+  notify-staff: true
+  # Words to block (case insensitive)
+  blocked-words: []
+
+# ═══════════════════════════════════════════════════════════
+# WARN SYSTEM
+# ═══════════════════════════════════════════════════════════
+
+warn:
+  # Enable or disable the entire warn system
+  enabled: true
+  # Maximum warnings before auto-ban triggers
+  max-warnings: 3
+  # Ban duration after reaching max warnings
+  # Units: seconds (s), minutes (m), hours (h), days (d)
+  ban-duration: "1d"
+  # Auto-warn player for spamming (requires spam-repeat-warn-threshold)
+  auto-warn-spam: false
+  # Auto-warn player for bad language (requires chat-filter.block-message: true)
+  auto-warn-language: true
+
+# ═══════════════════════════════════════════════════════════
+# SOUNDS
+# ═══════════════════════════════════════════════════════════
+
+sounds:
+  chat-toggle: "BLOCK_NOTE_BLOCK_PLING"
+  mention-receive: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  mention-send: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  private-message: "BLOCK_NOTE_BLOCK_CHIME"
+  announcement: "ENTITY_PLAYER_LEVELUP"
+  mute-action: "BLOCK_ANVIL_LAND"
+
+# ═══════════════════════════════════════════════════════════
+# HOVER UI SETTINGS → see hover.yml
+# ═══════════════════════════════════════════════════════════
+
+# ═══════════════════════════════════════════════════════════
+# JOIN & LEAVE MESSAGES
+# ═══════════════════════════════════════════════════════════
+
+join-leave:
+  enabled: true
+  join-message: "<gradient:#11998E:#38EF7D>➜</gradient> <white>%player_name%</white> <gradient:#A8E063:#56AB2F>joined the server</gradient>"
+  leave-message: "<gradient:#ED213A:#93291E>➜</gradient> <white>%player_name%</white> <gradient:#F5AF19:#F12711>left the server</gradient>"
+
+# ═══════════════════════════════════════════════════════════
+# NAMETAG SYSTEM (TAB-like scoreboard team prefix/suffix)
+# ═══════════════════════════════════════════════════════════
+
+nametags:
+  # Enable or disable nametag formatting entirely
+  enabled: true
+  # Set to true to hide all nametags above player heads
+  invisible-nametags: false
+
+# ═══════════════════════════════════════════════════════════
+# BELOW NAME
+# Shows a scoreboard objective BELOW the nametag (under the name)
+# value: must resolve to a number (PlaceholderAPI supported)
+# title: text shown as the objective label (e.g. "❤ Health")
+# ═══════════════════════════════════════════════════════════
+
+belowname:
+  enabled: false
+  # Title shown as the objective label below the name
+  title: "&c❤ Health"
+  # Value to display (must resolve to a number)
+  # Supports PlaceholderAPI: %player_health%, %statistic_deaths%, etc.
+  value: "%player_health%"
+
+# ═══════════════════════════════════════════════════════════
+# PING SPOOF
+# Hides real ping and shows a fake value in the tab list
+# Use /dg pingspoof on|off|<value> to control in-game
+# ═══════════════════════════════════════════════════════════
+
+ping-spoof:
+  enabled: false
+  # Fake ping value shown to all players (0-9999)
+  value: 1
